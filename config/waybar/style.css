@@ -1,0 +1,109 @@
+@import "current.css";
+
+* {
+    font-family: "JetBrains Mono", "Font Awesome 6 Free", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: transparent;
+    color: @fg;
+    transition-property: background-color;
+    transition-duration: 0.5s;
+}
+
+.modules-left, .modules-center, .modules-right {
+    background-color: @bg;
+    border: 1px solid @bg3;
+    border-radius: 12px;
+    padding: 2px 8px;
+    margin: 0 4px;
+}
+
+#workspaces button {
+    padding: 0 8px;
+    margin: 2px 2px;
+    color: @fg;
+    background-color: transparent;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+#workspaces button:hover {
+    background-color: @bg3;
+    color: @accent;
+}
+
+#workspaces button.active {
+    background-color: @accent;
+    color: @bg;
+}
+
+#workspaces button.urgent {
+    background-color: #ff5555;
+    color: #ffffff;
+}
+
+#window {
+    color: @fg;
+    margin: 0 8px;
+}
+
+#clock {
+    color: @accent;
+    font-weight: 700;
+}
+
+#cpu, #memory, #disk, #network, #pulseaudio, #backlight, #battery {
+    padding: 0 8px;
+    color: @fg;
+}
+
+#cpu { color: #ff79c6; }
+#memory { color: #8be9fd; }
+#disk { color: #50fa7b; }
+#network { color: #bd93f9; }
+#pulseaudio { color: #f1fa8c; }
+#backlight { color: #ffb86c; }
+#battery { color: #50fa7b; }
+#battery.critical { color: #ff5555; }
+#battery.warning { color: #f1fa8c; }
+
+#tray {
+    padding: 0 8px;
+}
+
+#custom-launcher {
+    color: @accent;
+    font-size: 16px;
+    padding: 0 6px;
+}
+
+#custom-theme, #custom-power, #custom-notifications, #custom-weather {
+    padding: 0 8px;
+    color: @fg;
+}
+
+#custom-theme {
+    color: @accent;
+}
+
+#custom-power {
+    color: #ff5555;
+}
+
+tooltip {
+    background-color: @bg;
+    border: 1px solid @bg3;
+    border-radius: 10px;
+    color: @fg;
+}
+
+tooltip label {
+    color: @fg;
+    padding: 4px 8px;
+}

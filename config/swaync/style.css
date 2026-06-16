@@ -1,0 +1,203 @@
+@import "current.css";
+
+* {
+    font-family: "JetBrains Mono", sans-serif;
+    font-size: 13px;
+}
+
+.notification-row {
+    outline: none;
+}
+
+.notification-row:focus,
+.notification-row:hover {
+    background: @bg2;
+}
+
+.notification {
+    border-radius: 12px;
+    margin: 6px 8px;
+    padding: 0;
+    border: 1px solid @bg3;
+    background: @bg;
+}
+
+.notification-content {
+    padding: 12px;
+}
+
+.close-button {
+    background: @bg2;
+    color: @fg;
+    border-radius: 8px;
+    padding: 4px;
+    margin: 6px;
+}
+
+.close-button:hover {
+    background: #ff5555;
+    color: #ffffff;
+}
+
+.notification-default-action,
+.notification-action {
+    padding: 4px;
+    margin: 0;
+    border-radius: 12px;
+    background: transparent;
+    border: none;
+}
+
+.notification-default-action:hover,
+.notification-action:hover {
+    background: @bg2;
+}
+
+.notification-default-action {
+    border-radius: 12px 12px 0 0;
+}
+
+.notification-action:last-child {
+    border-radius: 0 0 12px 12px;
+}
+
+.image {
+    border-radius: 8px;
+    margin-right: 12px;
+}
+
+.body {
+    color: @fg;
+}
+
+.summary {
+    font-weight: 700;
+    color: @accent;
+    font-size: 14px;
+}
+
+.time {
+    color: @bg3;
+    font-size: 11px;
+}
+
+.body-image {
+    border-radius: 8px;
+}
+
+.control-center {
+    background: @bg;
+    border: 1px solid @bg3;
+    border-radius: 16px;
+    padding: 12px;
+}
+
+.control-center-list {
+    background: transparent;
+}
+
+.floating-notifications {
+    background: transparent;
+}
+
+.widget-title {
+    font-weight: 700;
+    font-size: 14px;
+    color: @accent;
+    padding: 8px 12px;
+}
+
+.widget-title button {
+    background: @bg2;
+    border: 1px solid @bg3;
+    border-radius: 8px;
+    color: @fg;
+    padding: 4px 12px;
+}
+
+.widget-title button:hover {
+    background: @accent;
+    color: @bg;
+}
+
+.widget-inhibitors {
+    padding: 8px 12px;
+}
+
+.widget-inhibitors button {
+    background: @bg2;
+    border: 1px solid @bg3;
+    border-radius: 8px;
+    color: @fg;
+    padding: 4px 12px;
+}
+
+.widget-inhibitors button:hover {
+    background: @accent;
+    color: @bg;
+}
+
+.widget-dnd {
+    padding: 8px 12px;
+}
+
+.widget-dnd > switch {
+    background: @bg2;
+    border-radius: 12px;
+    border: 1px solid @bg3;
+}
+
+.widget-dnd > switch:checked {
+    background: @accent;
+}
+
+.widget-dnd > switch slider {
+    background: @fg;
+    border-radius: 10px;
+}
+
+.widget-mpris {
+    background: @bg2;
+    border-radius: 12px;
+    padding: 12px;
+    margin: 8px 0;
+}
+
+.widget-mpris-player {
+    padding: 8px;
+    margin: 4px 0;
+}
+
+.widget-mpris-title {
+    font-weight: 700;
+    color: @accent;
+}
+
+.widget-mpris-artist {
+    color: @fg;
+}
+
+.widget-volume,
+.widget-backlight {
+    padding: 8px 12px;
+}
+
+.widget-volume > box,
+.widget-backlight > box {
+    background: @bg2;
+    border-radius: 8px;
+    padding: 4px 8px;
+}
+
+.widget-volume scale trough,
+.widget-backlight scale trough {
+    background: @bg3;
+    border-radius: 4px;
+    min-height: 6px;
+}
+
+.widget-volume scale trough highlight,
+.widget-backlight scale trough highlight {
+    background: @accent;
+    border-radius: 4px;
+}

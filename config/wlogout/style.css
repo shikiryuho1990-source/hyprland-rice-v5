@@ -1,0 +1,83 @@
+@import "current.css";
+
+* {
+    font-family: "JetBrains Mono", sans-serif;
+    background-image: none;
+    transition: 20ms;
+    box-shadow: none;
+}
+
+window {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+button {
+    color: @fg;
+    font-size: 16px;
+    font-weight: 700;
+    background-color: @bg;
+    border: 2px solid @bg3;
+    border-radius: 16px;
+    margin: 8px;
+    padding: 20px;
+    min-width: 120px;
+    min-height: 80px;
+    transition: all 0.3s ease;
+}
+
+button:focus,
+button:active,
+button:hover {
+    background-color: @accent;
+    color: @bg;
+    border-color: @accent;
+    outline-style: none;
+}
+
+#lock {
+    background-image: image(url("/usr/share/wlogout/icons/lock.png"), url("/usr/local/share/wlogout/icons/lock.png"));
+    background-repeat: no-repeat;
+    background-position: center 20px;
+    background-size: 32px;
+    padding-top: 50px;
+}
+
+#logout {
+    background-image: image(url("/usr/share/wlogout/icons/logout.png"), url("/usr/local/share/wlogout/icons/logout.png"));
+    background-repeat: no-repeat;
+    background-position: center 20px;
+    background-size: 32px;
+    padding-top: 50px;
+}
+
+#suspend {
+    background-image: image(url("/usr/share/wlogout/icons/suspend.png"), url("/usr/local/share/wlogout/icons/suspend.png"));
+    background-repeat: no-repeat;
+    background-position: center 20px;
+    background-size: 32px;
+    padding-top: 50px;
+}
+
+#hibernate {
+    background-image: image(url("/usr/share/wlogout/icons/hibernate.png"), url("/usr/local/share/wlogout/icons/hibernate.png"));
+    background-repeat: no-repeat;
+    background-position: center 20px;
+    background-size: 32px;
+    padding-top: 50px;
+}
+
+#shutdown {
+    background-image: image(url("/usr/share/wlogout/icons/shutdown.png"), url("/usr/local/share/wlogout/icons/shutdown.png"));
+    background-repeat: no-repeat;
+    background-position: center 20px;
+    background-size: 32px;
+    padding-top: 50px;
+}
+
+#reboot {
+    background-image: image(url("/usr/share/wlogout/icons/reboot.png"), url("/usr/local/share/wlogout/icons/reboot.png"));
+    background-repeat: no-repeat;
+    background-position: center 20px;
+    background-size: 32px;
+    padding-top: 50px;
+}
